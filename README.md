@@ -256,7 +256,7 @@ P3-IoT-Based-Air-Quality-and-Pollution-Monitoring-Dashboard
 ## ThingSpeak Charts & Analytics
 
 
-![Charts](Output/chart_and_Air_Quality.png)
+![Charts](Output/chart_and_Air_Qulity.png)
 
 
 ## Wokwi Simulation
