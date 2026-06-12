@@ -249,27 +249,27 @@ P3-IoT-Based-Air-Quality-and-Pollution-Monitoring-Dashboard
 
 ## Dashboard
 
-```markdown
+
 ![Dashboard](Output/Dashboard.png)
-```
+
 
 ## ThingSpeak Charts & Analytics
 
-```markdown
+
 ![Charts](Output/chart_and_Air_Quality.png)
-```
+
 
 ## Wokwi Simulation
 
-```markdown
+
 ![Simulation](Output/Simulation.png)
-```
+
 
 ## Terminal Output
 
-```markdown
+
 ![Terminal](Output/Terminal_output.png)
-```
+
 
 ---
 
